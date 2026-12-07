@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Merge of sic-classification-utils to the repo and deprecation of original code
 - Merge of soc-classification-utils to the repo and deprecation of original code
+- Updated dependencies to remove dependabot alerts
 
 ## [0.1.0] - 2026-06-17
 
